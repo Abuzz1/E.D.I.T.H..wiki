@@ -30,7 +30,7 @@ Edith is currently 100% ran of Python. In addition, the project has three parts:
 
 After cloning, you'll see a folder named 'E.D.I.T.H.', open it. type python3 edith.py and go through the prompts
 ## Notice
- **Please note that this project is a work in the project and MAY not have all features yet** 
+ **Please note that this project is a work in progress. The project and MAY not have all features yet** 
 ## License
 
 Distributed under the BSD-3 License. See  `LICENSE in the main branch`  for more information.
